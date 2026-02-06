@@ -1,0 +1,831 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Ultra Pro",
+    "category": "Informatica",
+    "price": 1899.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p1/400/300"
+  },
+  {
+    "id": 2,
+    "name": "PC Gaming Extreme",
+    "category": "Informatica",
+    "price": 3499.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p2/400/300"
+  },
+  {
+    "id": 3,
+    "name": "Mini PC Office",
+    "category": "Informatica",
+    "price": 699.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p3/400/300"
+  },
+  {
+    "id": 4,
+    "name": "Server Rack Pro",
+    "category": "Informatica",
+    "price": 19999.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p4/400/300"
+  },
+  {
+    "id": 5,
+    "name": "Notebook Studente",
+    "category": "Informatica",
+    "price": 499.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p5/400/300"
+  },
+
+  {
+    "id": 6,
+    "name": "Mouse Wireless",
+    "category": "Accessori",
+    "price": 24.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p6/400/300"
+  },
+  {
+    "id": 7,
+    "name": "Tastiera Meccanica RGB",
+    "category": "Accessori",
+    "price": 129.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p7/400/300"
+  },
+  {
+    "id": 8,
+    "name": "Tappetino Mouse XL",
+    "category": "Accessori",
+    "price": 19.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p8/400/300"
+  },
+  {
+    "id": 9,
+    "name": "Hub USB-C",
+    "category": "Accessori",
+    "price": 39.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p9/400/300"
+  },
+  {
+    "id": 10,
+    "name": "Webcam Full HD",
+    "category": "Accessori",
+    "price": 59.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p10/400/300"
+  },
+
+  {
+    "id": 11,
+    "name": "Cuffie Bluetooth",
+    "category": "Audio",
+    "price": 89.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p11/400/300"
+  },
+  {
+    "id": 12,
+    "name": "Microfono USB",
+    "category": "Audio",
+    "price": 69.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p12/400/300"
+  },
+  {
+    "id": 13,
+    "name": "Soundbar Dolby",
+    "category": "Audio",
+    "price": 299.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p13/400/300"
+  },
+  {
+    "id": 14,
+    "name": "Mixer Audio Pro",
+    "category": "Audio",
+    "price": 899.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p14/400/300"
+  },
+  {
+    "id": 15,
+    "name": "Cuffie Studio",
+    "category": "Audio",
+    "price": 199.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p15/400/300"
+  },
+
+  {
+    "id": 16,
+    "name": "Smartphone Flagship",
+    "category": "Telefonia",
+    "price": 1299.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p16/400/300"
+  },
+  {
+    "id": 17,
+    "name": "Smartphone Budget",
+    "category": "Telefonia",
+    "price": 199.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p17/400/300"
+  },
+  {
+    "id": 18,
+    "name": "Tablet Pro",
+    "category": "Telefonia",
+    "price": 999.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p18/400/300"
+  },
+  {
+    "id": 19,
+    "name": "Smartwatch LTE",
+    "category": "Telefonia",
+    "price": 349.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p19/400/300"
+  },
+  {
+    "id": 20,
+    "name": "Auricolari Wireless",
+    "category": "Telefonia",
+    "price": 149.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p20/400/300"
+  },
+
+  {
+    "id": 21,
+    "name": "Fotocamera Mirrorless",
+    "category": "Fotografia",
+    "price": 1899.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p21/400/300"
+  },
+  {
+    "id": 22,
+    "name": "Reflex Professionale",
+    "category": "Fotografia",
+    "price": 3499.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p22/400/300"
+  },
+  {
+    "id": 23,
+    "name": "Obiettivo 50mm",
+    "category": "Fotografia",
+    "price": 249.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p23/400/300"
+  },
+  {
+    "id": 24,
+    "name": "Treppiede Carbonio",
+    "category": "Fotografia",
+    "price": 179.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p24/400/300"
+  },
+  {
+    "id": 25,
+    "name": "Drone 4K",
+    "category": "Fotografia",
+    "price": 1299.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p25/400/300"
+  },
+
+  {
+    "id": 26,
+    "name": "Aspirapolvere Robot",
+    "category": "Casa",
+    "price": 599.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p26/400/300"
+  },
+  {
+    "id": 27,
+    "name": "Lampadina Smart",
+    "category": "Casa",
+    "price": 19.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p27/400/300"
+  },
+  {
+    "id": 28,
+    "name": "Ventilatore Smart",
+    "category": "Casa",
+    "price": 129.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p28/400/300"
+  },
+  {
+    "id": 29,
+    "name": "Termostato WiFi",
+    "category": "Casa",
+    "price": 249.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p29/400/300"
+  },
+  {
+    "id": 30,
+    "name": "Sensore Movimento",
+    "category": "Casa",
+    "price": 49.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p30/400/300"
+  },
+
+  {
+    "id": 31,
+    "name": "Scrivania Design",
+    "category": "Arredamento",
+    "price": 799.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p31/400/300"
+  },
+  {
+    "id": 32,
+    "name": "Sedia Ergonomica",
+    "category": "Arredamento",
+    "price": 499.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p32/400/300"
+  },
+  {
+    "id": 33,
+    "name": "Libreria Moderna",
+    "category": "Arredamento",
+    "price": 899.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p33/400/300"
+  },
+  {
+    "id": 34,
+    "name": "Tavolo Ufficio",
+    "category": "Arredamento",
+    "price": 1199.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p34/400/300"
+  },
+  {
+    "id": 35,
+    "name": "Armadio Smart",
+    "category": "Arredamento",
+    "price": 4999.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p35/400/300"
+  },
+
+  {
+    "id": 36,
+    "name": "Frigorifero Smart",
+    "category": "Elettrodomestici",
+    "price": 3499.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p36/400/300"
+  },
+  {
+    "id": 37,
+    "name": "Forno Elettrico",
+    "category": "Elettrodomestici",
+    "price": 899.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p37/400/300"
+  },
+  {
+    "id": 38,
+    "name": "Lavatrice Smart",
+    "category": "Elettrodomestici",
+    "price": 1299.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p38/400/300"
+  },
+  {
+    "id": 39,
+    "name": "Lavastoviglie",
+    "category": "Elettrodomestici",
+    "price": 999.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p39/400/300"
+  },
+  {
+    "id": 40,
+    "name": "Macchina Caffè Pro",
+    "category": "Elettrodomestici",
+    "price": 1599.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p40/400/300"
+  },
+
+  {
+    "id": 41,
+    "name": "IDE Professionale",
+    "category": "Software",
+    "price": 199.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p41/400/300"
+  },
+  {
+    "id": 42,
+    "name": "Licenza Antivirus",
+    "category": "Software",
+    "price": 39.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p42/400/300"
+  },
+  {
+    "id": 43,
+    "name": "Sistema Gestionale",
+    "category": "Software",
+    "price": 4999.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p43/400/300"
+  },
+  {
+    "id": 44,
+    "name": "Software CAD",
+    "category": "Software",
+    "price": 9999.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p44/400/300"
+  },
+  {
+    "id": 45,
+    "name": "Editor Video Pro",
+    "category": "Software",
+    "price": 299.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p45/400/300"
+  },
+
+  {
+    "id": 46,
+    "name": "Corso HTML Base",
+    "category": "Formazione",
+    "price": 19.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p46/400/300"
+  },
+  {
+    "id": 47,
+    "name": "Corso JavaScript",
+    "category": "Formazione",
+    "price": 49.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p47/400/300"
+  },
+  {
+    "id": 48,
+    "name": "Corso React",
+    "category": "Formazione",
+    "price": 99.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p48/400/300"
+  },
+  {
+    "id": 49,
+    "name": "Master Web Dev",
+    "category": "Formazione",
+    "price": 1999.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p49/400/300"
+  },
+  {
+    "id": 50,
+    "name": "Abbonamento Learning",
+    "category": "Formazione",
+    "price": 9.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p50/400/300"
+  },
+
+  {
+    "id": 51,
+    "name": "Mini Corso Git",
+    "category": "Formazione",
+    "price": 0.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p51/400/300"
+  },
+  {
+    "id": 52,
+    "name": "Tool Backup",
+    "category": "Software",
+    "price": 59.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p52/400/300"
+  },
+  {
+    "id": 53,
+    "name": "Speaker Portatile",
+    "category": "Audio",
+    "price": 79.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p53/400/300"
+  },
+  {
+    "id": 54,
+    "name": "Caricatore Wireless",
+    "category": "Accessori",
+    "price": 29.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p54/400/300"
+  },
+  {
+    "id": 55,
+    "name": "Router WiFi 6",
+    "category": "Informatica",
+    "price": 199.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p55/400/300"
+  },
+
+  {
+    "id": 56,
+    "name": "SSD 2TB",
+    "category": "Informatica",
+    "price": 349.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p56/400/300"
+  },
+  {
+    "id": 57,
+    "name": "Monitor Ultrawide",
+    "category": "Informatica",
+    "price": 1299.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p57/400/300"
+  },
+  {
+    "id": 58,
+    "name": "Stampante Laser",
+    "category": "Informatica",
+    "price": 399.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p58/400/300"
+  },
+  {
+    "id": 59,
+    "name": "NAS Domestico",
+    "category": "Informatica",
+    "price": 899.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p59/400/300"
+  },
+  {
+    "id": 60,
+    "name": "Firewall Hardware",
+    "category": "Informatica",
+    "price": 1499.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p60/400/300"
+  },
+
+  {
+    "id": 61,
+    "name": "Mouse Verticale",
+    "category": "Accessori",
+    "price": 49.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p61/400/300"
+  },
+  {
+    "id": 62,
+    "name": "Dock Station",
+    "category": "Accessori",
+    "price": 179.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p62/400/300"
+  },
+  {
+    "id": 63,
+    "name": "Cavo Thunderbolt",
+    "category": "Accessori",
+    "price": 59.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p63/400/300"
+  },
+  {
+    "id": 64,
+    "name": "Supporto Laptop",
+    "category": "Accessori",
+    "price": 39.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p64/400/300"
+  },
+  {
+    "id": 65,
+    "name": "Zaino Tech",
+    "category": "Accessori",
+    "price": 99.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p65/400/300"
+  },
+
+  {
+    "id": 66,
+    "name": "Cuffie Noise Cancelling",
+    "category": "Audio",
+    "price": 299.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p66/400/300"
+  },
+  {
+    "id": 67,
+    "name": "Interfaccia Audio",
+    "category": "Audio",
+    "price": 199.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p67/400/300"
+  },
+  {
+    "id": 68,
+    "name": "Microfono Condensatore",
+    "category": "Audio",
+    "price": 149.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p68/400/300"
+  },
+  {
+    "id": 69,
+    "name": "Casse Monitor Studio",
+    "category": "Audio",
+    "price": 799.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p69/400/300"
+  },
+  {
+    "id": 70,
+    "name": "Registratore Digitale",
+    "category": "Audio",
+    "price": 249.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p70/400/300"
+  },
+
+  {
+    "id": 71,
+    "name": "Telefono Rugged",
+    "category": "Telefonia",
+    "price": 499.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p71/400/300"
+  },
+  {
+    "id": 72,
+    "name": "Tablet Kids",
+    "category": "Telefonia",
+    "price": 149.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p72/400/300"
+  },
+  {
+    "id": 73,
+    "name": "Power Bank 20000mAh",
+    "category": "Telefonia",
+    "price": 49.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p73/400/300"
+  },
+  {
+    "id": 74,
+    "name": "Supporto Auto Smartphone",
+    "category": "Telefonia",
+    "price": 19.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p74/400/300"
+  },
+  {
+    "id": 75,
+    "name": "Caricatore Auto",
+    "category": "Telefonia",
+    "price": 14.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p75/400/300"
+  },
+
+  {
+    "id": 76,
+    "name": "Action Cam",
+    "category": "Fotografia",
+    "price": 399.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p76/400/300"
+  },
+  {
+    "id": 77,
+    "name": "Stabilizzatore Gimbal",
+    "category": "Fotografia",
+    "price": 299.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p77/400/300"
+  },
+  {
+    "id": 78,
+    "name": "Flash Esterno",
+    "category": "Fotografia",
+    "price": 199.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p78/400/300"
+  },
+  {
+    "id": 79,
+    "name": "Zaino Fotografico",
+    "category": "Fotografia",
+    "price": 149.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p79/400/300"
+  },
+  {
+    "id": 80,
+    "name": "Scheda SD 256GB",
+    "category": "Fotografia",
+    "price": 89.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p80/400/300"
+  },
+
+  {
+    "id": 81,
+    "name": "Purificatore Aria",
+    "category": "Casa",
+    "price": 399.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p81/400/300"
+  },
+  {
+    "id": 82,
+    "name": "Umidificatore",
+    "category": "Casa",
+    "price": 99.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p82/400/300"
+  },
+  {
+    "id": 83,
+    "name": "Telecamera Sicurezza",
+    "category": "Casa",
+    "price": 149.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p83/400/300"
+  },
+  {
+    "id": 84,
+    "name": "Serratura Smart",
+    "category": "Casa",
+    "price": 249.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p84/400/300"
+  },
+  {
+    "id": 85,
+    "name": "Campanello Smart",
+    "category": "Casa",
+    "price": 199.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p85/400/300"
+  },
+
+  {
+    "id": 86,
+    "name": "Letto Smart",
+    "category": "Arredamento",
+    "price": 8999.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p86/400/300"
+  },
+  {
+    "id": 87,
+    "name": "Divano Modulare",
+    "category": "Arredamento",
+    "price": 6999.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p87/400/300"
+  },
+  {
+    "id": 88,
+    "name": "Poltrona Relax",
+    "category": "Arredamento",
+    "price": 1999.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p88/400/300"
+  },
+  {
+    "id": 89,
+    "name": "Mobile TV",
+    "category": "Arredamento",
+    "price": 1299.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p89/400/300"
+  },
+  {
+    "id": 90,
+    "name": "Cassettiera",
+    "category": "Arredamento",
+    "price": 599.99,
+    "type": "Fisico",
+    "img": "https://picsum.photos/seed/p90/400/300"
+  },
+
+  {
+    "id": 91,
+    "name": "Asciugatrice",
+    "category": "Elettrodomestici",
+    "price": 1299.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p91/400/300"
+  },
+  {
+    "id": 92,
+    "name": "Piano Induzione",
+    "category": "Elettrodomestici",
+    "price": 1599.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p92/400/300"
+  },
+  {
+    "id": 93,
+    "name": "Cappa Aspirante",
+    "category": "Elettrodomestici",
+    "price": 999.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p93/400/300"
+  },
+  {
+    "id": 94,
+    "name": "Congelatore Verticale",
+    "category": "Elettrodomestici",
+    "price": 899.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p94/400/300"
+  },
+  {
+    "id": 95,
+    "name": "Forno a Vapore",
+    "category": "Elettrodomestici",
+    "price": 1999.99,
+    "type": "Elettronica",
+    "img": "https://picsum.photos/seed/p95/400/300"
+  },
+
+  {
+    "id": 96,
+    "name": "Suite Office",
+    "category": "Software",
+    "price": 149.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p96/400/300"
+  },
+  {
+    "id": 97,
+    "name": "CRM Aziendale",
+    "category": "Software",
+    "price": 7999.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p97/400/300"
+  },
+  {
+    "id": 98,
+    "name": "ERP Enterprise",
+    "category": "Software",
+    "price": 19999.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p98/400/300"
+  },
+  {
+    "id": 99,
+    "name": "Tool Analytics",
+    "category": "Software",
+    "price": 299.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p99/400/300"
+  },
+  {
+    "id": 100,
+    "name": "Licenza Lifetime",
+    "category": "Software",
+    "price": 499.99,
+    "type": "Digitale",
+    "img": "https://picsum.photos/seed/p100/400/300"
+  },
+
+  {
+    "id": 101,
+    "name": "MIMMO",
+    "category": "MODEM",
+    "price": 21000,
+    "type": "Epic",
+    "img": "https://picsum.photos/seed/p100/400/300"
+  }
+
+]

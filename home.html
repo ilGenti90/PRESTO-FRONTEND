@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matrix Project Home</title>
+  
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  
+  <!-- CSS personale -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- AOS CDN -->
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Inconsolata:wght@200..900&family=Lilex:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  
+  <!-- swiper cdn -->
+  <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+  
+  
+</head>
+
+<body >
+  
+  <!-- MATRIX BACKGROUND -->
+  <canvas id="matrix"></canvas>
+  
+  <!-- OVERLAY BLUR (full page) -->
+  <div class="overlay"></div>
+  
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top hidden">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">MatrixProject</a>
+      
+      <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="home.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="annunci.html">Annunci</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="chisiamo.html">Chi Siamo</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<header class="header container-fluid">
+  <div class="row vh-100 align-items-center">
+    <div class="col-12 content text-center" id="intro">
+      
+      <!-- TERMINAL H1 -->
+      <h1 class="display-4 fw-bold terminal-h1">
+        <span class="cmdline">
+          <span class="prompt">&gt;</span><span id="cmdPrefix"></span><span id="cursor" class="cursor">_</span>
+        </span>
+        
+        <span class="wordline">
+          <span id="cmdWord" class="rotating-word"></span>
+        </span>
+      </h1>
+      
+      <p class="header-sub mt-3">
+        Tutto cìò di cui hai bisogno è qui.
+      </p>
+      <span class="text-white">Il futuro è digitale , il codice è il suo linguaggio. </span>
+
+
+
+      
+      <div class="d-flex justify-content-center flex-wrap">
+        <button class="btn btn-custom btn-red">Scopri di più</button>
+        <button class="btn btn-custom btn-blue">Click Here</button>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- FINE HEADER -->
+
+<!-- SECTION CARDS -->
+<section class="container" id="my-section" data-aos="zoom-in-up">
+  <div class="row g-4 justify-content-center">
+    <div class="col-10 col-md-4 d-flex">
+      <div class="matrix-card w-100 text-center">
+        <i class="fa-brands fa-playstation fa-beat-fade fa-xl"></i>
+        <h3 class="mt-3">Hacking e Cyber Security</h3>
+        <p>Strumenti e dispositivi per test di sicurezza, analisi delle reti e protezione dei sistemi digitali.</p>
+      </div>
+    </div>
+    
+    <div class="col-10 col-md-4 d-flex">
+      <div class="matrix-card w-100 text-center">
+        <i class="fa-brands fa-playstation fa-beat-fade fa-xl"></i>
+        <h3 class="mt-3">Coding e Sviluppo Software</h3>
+        <p>Accessori, hardware e tool pensati per programmatori, maker e creatori di soluzioni digitali.</p>
+      </div>
+    </div>
+    
+    <div class="col-10 col-md-4 d-flex">
+      <div class="matrix-card w-100 text-center">
+        <i class="fa-brands fa-playstation fa-beat-fade fa-xl"></i>
+        <h3 class="mt-3">Tecnologia e Ufficio</h3>
+        <p>Prodotti tecnologici per migliorare produttività, organizzazione e performance lavorative.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- FINE SECTION CARDS -->
+
+<!--Numeri incrementali -->
+
+
+
+<section class="container " id="my-section" >
+  <div class="row" data-aos="fade-up-right" >
+    <div class="col-12 col-md-6"><img src="/media/matrix_pillole.jpg" alt="immagine matrix_pillole" class="img-fluid">
+    </div>
+    <div class="col-12 col-md-6" data-aos="flip-right">
+      <h3 class="text-center">Un pò di numeri</h3>
+      <p> <span class="number" id="firstNumber"> 0 </span> vendite giornaliere</p>
+      <p><span class="number" id="secondNumber"> 0 </span> clienti soddisfatti</p>
+      <p><span class="number" id="thirdNumber"> 0 </span> tazzine di caffè consumate</p>
+    </div>
+  </div>
+</section>
+<!-- FINE Numeri incrementali -->
+
+<!-- RECENSIONI CAROSELLO ------>
+
+<section class="container" id="my-section2" data-aos="zoom-in-up">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-8 text-center">
+      <!-- Slider main container -->
+      <div class="swiper">
+        <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+          <!-- Slides -->
+          
+          
+          
+        </div>
+        
+        <!-- If we need navigation buttons -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+        
+        
+        
+      </div>
+    </div>
+  </section>
+  
+  
+  
+  <!-- FINE RECENSIONI CAROSELLO ------>
+
+
+  <!-- INIZIO FOOTER -->
+   <footer class="py-2 mt-3" id="my-section2" data-aos="fade-up">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Colonna sinistra -->
+      <div class="col-md-6 text-center text-md-start mb-3 mb-md-0 footer-column">
+        <ul>
+            <li><a href="./home.html">Home</a></li>
+            <li><a href="./index.html">Matrix</a></li>
+            <li><a href="#">Account</a></li>
+            <li><a href="./chisiamo.html">Chi Siamo</a></li>
+            <li><a href="#">Privacy</a></li>
+          </ul>
+      </div>
+
+      <!-- Colonna destra -->
+      <div class="col-md-6 text-center text-md-end">
+         <p class="h6">Seguici sui nostri social</p>
+          <i class="fa-brands fa-facebook fa-xl" style="color: #ffffff;"></i>
+          <i class="fa-brands fa-instagram fa-xl" style="color: #ffffff;"></i>
+          <i class="fa-brands fa-x-twitter fa-xl" style="color: #ffffff;"></i>
+          <i class="fa-brands fa-tiktok fa-xl" style="color: #ffffff;"></i>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary my-3">
+
+    <div class="text-center small">
+      <p> &copy; 2026 MatrixProject. Tutti i diritti riservati. Project for <strong>Aulab</strong> by IlGenti_90</p>
+    </div>
+  </div>
+</footer>
+
+    <!-- FINE FOOTER -->
+         
+  
+  
+  
+  
+  
+  
+  <!-- swiper js -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  
+  
+  <!-- Font Awesome (icone) -->
+  <script src="https://kit.fontawesome.com/6f792b5773.js" crossorigin="anonymous"></script>
+  
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- AOS JS -->
+   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+   <script>
+  AOS.init();
+</script>
+  
+  <!-- JS -->
+  <script src="matrix.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>
